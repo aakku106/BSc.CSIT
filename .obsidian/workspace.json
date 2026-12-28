@@ -11,10 +11,26 @@
             "id": "bc6c45c3d34fb23f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "6th_sem/CDC/Exam.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Exam"
             }
           }
         ]
@@ -154,7 +170,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "6th_sem/CDC/Exam.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
             }
@@ -193,6 +211,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "6th_sem/CDC/Exam.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -244,44 +263,46 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "332310fb898c0111",
+  "active": "bc6c45c3d34fb23f",
   "lastOpenFiles": [
+    "6th_sem/CDC/outputs.pdf",
+    "6th_sem/CDC/Exam.md",
     "BSc.CSIT.md",
-    "E-Com/EXAM.md",
-    "E-Com/Answers.md",
-    "E-Com/Old_sets/2081.md",
-    "E-Com/Answers.md.download/Answers.md",
-    "E-Com/Answers.md.download",
-    "E-Com/Syllabus.md",
-    "FrontPage.pages.pdf",
-    "Technical Writing.md",
-    "Software Engenearing.md",
-    "E-commerce.md",
-    "DotNet.md",
-    "E-Com/Nepal_E-Commerce_Payments.mp4",
-    "E-Com/econimtReport.pdf",
-    "TW/IT Education in Nepal_ A Survival Guide.pdf",
-    "TW/AdarashaGaihre_Resume_6thSem.pdf",
-    "TW/EXAM.md",
-    "TW/EXXAM.md",
-    "README.md",
-    "CDC.md",
-    "CDC/Syllabus.md",
-    "CDC/outputs.pdf",
-    "CDC/Exam.md",
-    "CDC/LAB/CDC_LAB_All_Compiled.md",
-    "CDC/LAB/CDC_LAB_All.md",
-    "DOTNET/LAB/DOTNET_Labs_All.md",
-    "DOTNET/LAB/DOTNET_Labs_Code.md",
-    "DOTNET/EXAM.md",
-    "DOTNET/Syllabus.md",
-    "DOTNET/LAB/CSIT- Lab 1&2.pdf",
-    "DOTNET/LAB/CSIT- Lab 5,6.pdf",
-    "CDC/LAB",
-    "E-Gov/EXAM.md",
-    "TW/Old_sets/Model.md",
-    "TW/Old_sets/2079.md",
-    "TW/Old_sets/2076.md",
+    "AGENTS.md",
+    "8th_sem/8th_sem.md",
+    "8th_sem",
+    "7th_sem/7th_sem.md",
+    "7th_sem",
+    "5th_sem/5th_sem.md",
+    "5th_sem",
+    "4th_sem/4th_sem.md",
+    "4th_sem",
+    "3rd_sem/3rd_sem.md",
+    "3rd_sem",
+    "2nd_sem/2nd_sem.md",
+    "2nd_sem",
+    "1st_sem/1st_sem.md",
+    "1st_sem",
+    "6th_sem/6th_sem.md",
+    "6th_sem/DOTNET/LAB/LAB11/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll",
+    "6th_sem/DOTNET/LAB/LAB12/bin/Debug/net10.0/runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a",
+    "6th_sem/DOTNET/LAB/LAB11/bin/Debug/net10.0/runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll",
+    "6th_sem/DOTNET/MVC/learnMVC/wwwroot/lib/jquery-validation/LICENSE.md",
+    "6th_sem/DOTNET/LAB/LAB7/wwwroot/lib/jquery-validation/LICENSE.md",
+    "6th_sem/DOTNET/LAB/LAB9/wwwroot/lib/jquery-validation/LICENSE.md",
+    "6th_sem/DOTNET/LAB/LAB8/wwwroot/lib/jquery-validation/LICENSE.md",
+    "6th_sem/DOTNET/LAB/LAB14/wwwroot/lib/jquery-validation/LICENSE.md",
+    "6th_sem/DOTNET/LAB/LAB13/wwwroot/lib/jquery-validation/LICENSE.md",
+    "6th_sem/DOTNET/LAB/LAB10/wwwroot/lib/jquery-validation/LICENSE.md",
+    "6th_sem/TW/Old_sets/Model.md",
+    "6th_sem/TW/Old_sets/2081.md",
+    "6th_sem/TW/Old_sets/2080.md",
+    "6th_sem/TW/Old_sets/2079.md",
+    "6th_sem/TW/Old_sets/2078.md",
+    "6th_sem/TW/Old_sets/2076.md",
+    "6th_sem/TW/Old_sets/2075.md",
+    "6th_sem/E-Gov/Nepal’s E-Governance Dilemma.png",
+    "6th_sem/E-Gov/Nagarik App vs Photocopies_.png",
     "Untitled.canvas"
   ]
 }
