@@ -1,4 +1,5 @@
 ---
+Course: "[[BSc.CSIT]]"
 Subject: "[[E-commerce]]"
 Topic: Important Questions Analysis
 dg-publish: true
