@@ -1,6 +1,10 @@
 # Mac system files
 .DS_Store
 
+# Python bytecode from syllabus extraction tools
+__pycache__/
+*.pyc
+
 # .NET Build artifacts
 [Bb]in/
 [Oo]bj/
