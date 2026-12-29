@@ -1,0 +1,14 @@
+---
+Course: "[[BSc.CSIT]]"
+Semester: 7
+dg-publish: true
+---
+
+# Advanced Java Programming
+
+**Course Code:** CSC419 · **Type:** Core · **Credit Hours:** 3
+
+**Quick links**
+- [[7th_sem/AJP/Syllabus|Syllabus]]
+
+← Back to [[7th_sem/7th_sem|7th Semester]]
